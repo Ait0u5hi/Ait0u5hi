@@ -80,8 +80,7 @@ total_year = cc["contributionCalendar"]["totalContributions"]
 bio = (prof.get("bio") or "").replace(" — ", " · ").replace("—", "-").strip()
 # featured/pinned projects (name, short descriptor) -- edit to change what's shown
 FEATURED = [("hermes-agent", "agent framework"),
-            ("gh-workflows", "reusable CI/CD"),
-            ("hermes-plugin-workspace-guard", "agent sandbox")]
+            ("gh-workflows", "reusable CI/CD")]
 featured = FEATURED
 DATA = dict(name=u["name"] or USER, followers=u["followers"]["totalCount"],
             following=prof.get("following", 0), age=age, location=prof.get("location") or "",
