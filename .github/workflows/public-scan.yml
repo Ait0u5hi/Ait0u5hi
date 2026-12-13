@@ -22,6 +22,6 @@ permissions:
 
 jobs:
   public-scan:
-    uses: Ait0u5hi/gh-workflows/.github/workflows/reusable-public-scan.yml@465536f3935ded5345955b4f7e16b3b5e911a766
+    uses: Ait0u5hi/gh-workflows/.github/workflows/reusable-public-scan.yml@f4977882cbf667a3102d9fccc2623882c3b21430
     secrets:
       private-names: ${{ secrets.PRIVATE_NAMES }}
